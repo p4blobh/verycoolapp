@@ -23,7 +23,7 @@ def main(page: ft.Page):
             ),
         col={"xs": 12, "sm": 6, "md": 4, "lg": 3},
         on_click=openGame,
-        
+        aspect_ratio=2.2
         )
         for game in games
     ]
@@ -31,10 +31,12 @@ def main(page: ft.Page):
     layout = ft.Container(
         content=ft.Column(
             controls=[
-            ft.ResponsiveRow(controls=cards, spacing=15
+            ft.Image(src="/Users/eunjaekim/Downloads/gameTitle_01 (2000 x 1000 px).png", width=400, height=200),
+            ft.ResponsiveRow(controls=cards, spacing=30, run_spacing=30
             ),
         ],
-        spacing=2,
+        horizontal_alignment=ft.CrossAxisAlignment.CENTER,
+        spacing=5,
         expand=True,
         ),
     )
