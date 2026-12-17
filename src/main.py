@@ -31,7 +31,7 @@ def main(page: ft.Page):
     layout = ft.Container(
         content=ft.Column(
             controls=[
-            ft.Image(src="/Users/eunjaekim/Downloads/gameTitle_01 (2000 x 1000 px).png", width=400, height=200),
+            ft.Image(src="gameTitle_01 (2000 x 1000 px).png", width=400, height=200),
             ft.ResponsiveRow(controls=cards, spacing=30, run_spacing=30
             ),
         ],
